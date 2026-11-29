@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T09:59:23+08:00",
+  "fetched_at": "2026-11-29T10:35:27+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,128 +16,128 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 140 ms"
+      "detail": "HTTP 200, 60 KB in 57 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 213 ms"
+      "detail": "HTTP 200, 60 KB in 80 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 285 ms"
+      "detail": "HTTP 200, 60 KB in 58 ms"
     },
     {
       "name": "Earnings radar, page 4",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=300",
       "ok": true,
-      "detail": "HTTP 200, 17 KB in 378 ms"
+      "detail": "HTTP 200, 17 KB in 36 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 69 ms"
+      "detail": "HTTP 200, 148 KB in 171 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 194 ms"
+      "detail": "HTTP 200, 1 KB in 77 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 84 ms"
+      "detail": "HTTP 200, 361 KB in 165 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 15 ms"
+      "detail": "HTTP 200, 156 KB in 39 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 61 ms"
+      "detail": "HTTP 200, 1 KB in 117 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 182 ms"
+      "detail": "HTTP 200, 657 KB in 92 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 30 ms"
+      "detail": "HTTP 200, 153 KB in 45 ms"
     },
     {
-      "name": "Palo Alto Networks Inc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/index.json",
+      "name": "GAP INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075088/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 172 ms"
+      "detail": "HTTP 200, 1 KB in 59 ms"
     },
     {
-      "name": "Palo Alto Networks Inc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+      "name": "GAP INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075088/q32026eprexhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 184 KB in 97 ms"
+      "detail": "HTTP 200, 282 KB in 54 ms"
     },
     {
-      "name": "PRECISION OPTICS CORPORATION, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/867840/000168316826008861/index.json",
+      "name": "LOWES COMPANIES INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 264 ms"
+      "detail": "HTTP 200, 2 KB in 104 ms"
     },
     {
-      "name": "PRECISION OPTICS CORPORATION, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/867840/000168316826008861/poci_ex9901.htm",
+      "name": "LOWES COMPANIES INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/exhibit991-10302026.htm",
       "ok": true,
-      "detail": "HTTP 200, 116 KB in 70 ms"
+      "detail": "HTTP 200, 251 KB in 80 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 25 ms"
+      "detail": "HTTP 200, 3,175 KB in 65 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 16 ms"
+      "detail": "HTTP 200, 4,447 KB in 62 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 18 ms"
+      "detail": "HTTP 200, 2,745 KB in 49 ms"
     },
     {
-      "name": "Palo Alto Networks Inc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327567.json",
+      "name": "GAP INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000039911.json",
       "ok": true,
-      "detail": "HTTP 200, 3,147 KB in 72 ms"
+      "detail": "HTTP 200, 3,798 KB in 507 ms"
     },
     {
-      "name": "PRECISION OPTICS CORPORATION, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000867840.json",
+      "name": "LOWES COMPANIES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json",
       "ok": true,
-      "detail": "HTTP 200, 1,819 KB in 57 ms"
+      "detail": "HTTP 200, 3,680 KB in 367 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000867840.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000039911.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000060667.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001327567.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -148,11 +148,11 @@
     "efts.sec.gov_search-index_from300.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1327567_000132756726000030_ex991q127earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_1327567_000132756726000030_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_867840_000168316826008861_index.json",
-    "www.sec.gov_Archives_edgar_data_867840_000168316826008861_poci_ex9901.htm"
+    "www.sec.gov_Archives_edgar_data_39911_000162828026075088_index.json",
+    "www.sec.gov_Archives_edgar_data_39911_000162828026075088_q32026eprexhibit991.htm",
+    "www.sec.gov_Archives_edgar_data_60667_000006066726000126_exhibit991-10302026.htm",
+    "www.sec.gov_Archives_edgar_data_60667_000006066726000126_index.json"
   ]
 }
