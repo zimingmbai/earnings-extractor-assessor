@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-01T18:08:30+08:00",
+  "fetched_at": "2026-12-03T00:45:33+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-17",
-    "end": "2026-12-01",
+    "start": "2026-11-18",
+    "end": "2026-12-02",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,145 +14,145 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 336 ms"
+      "detail": "HTTP 200, 59 KB in 582 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 1150 ms"
-    },
-    {
-      "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
-      "ok": true,
-      "detail": "HTTP 200, 6 KB in 242 ms"
+      "detail": "HTTP 200, 53 KB in 60 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 115 ms"
+      "detail": "HTTP 200, 148 KB in 31 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 205 ms"
+      "detail": "HTTP 200, 1 KB in 239 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 115 ms"
+      "detail": "HTTP 200, 361 KB in 141 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 128 ms"
+      "detail": "HTTP 200, 156 KB in 18 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 108 ms"
+      "detail": "HTTP 200, 1 KB in 88 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 100 ms"
+      "detail": "HTTP 200, 657 KB in 196 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 73 ms"
+      "detail": "HTTP 200, 153 KB in 17 ms"
     },
     {
-      "name": "MATTHEWS INTERNATIONAL CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000118/index.json",
+      "name": "Fluence Energy, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 110 ms"
+      "detail": "HTTP 200, 1 KB in 203 ms"
     },
     {
-      "name": "MATTHEWS INTERNATIONAL CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000118/ex991_4q2026earningspr.htm",
+      "name": "Fluence Energy, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/0001868941-26-000056-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 348 KB in 107 ms"
+      "detail": "HTTP 200, 10 KB in 191 ms"
     },
     {
-      "name": "GRIFFON CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/50725/000162828026074359/index.json",
+      "name": "Fluence Energy, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/flncq4andfullfy26earningsp.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 129 ms"
+      "detail": "HTTP 200, 406 KB in 227 ms"
     },
     {
-      "name": "GRIFFON CORP filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/50725/000162828026074359/0001628280-26-074359-index.htm",
+      "name": "Vestis Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/index.json",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 105 ms"
+      "detail": "HTTP 200, 4 KB in 108 ms"
     },
     {
-      "name": "GRIFFON CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/50725/000162828026074359/gffearningsreleaseq42026ex.htm",
+      "name": "Vestis Corp filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 344 KB in 184 ms"
+      "detail": "HTTP 200, 18 KB in 80 ms"
+    },
+    {
+      "name": "Vestis Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
+      "ok": true,
+      "detail": "HTTP 200, 408 KB in 116 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 240 ms"
+      "detail": "HTTP 200, 3,175 KB in 41 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 123 ms"
+      "detail": "HTTP 200, 4,447 KB in 22 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 119 ms"
+      "detail": "HTTP 200, 2,745 KB in 25 ms"
     },
     {
-      "name": "MATTHEWS INTERNATIONAL CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063296.json",
+      "name": "Fluence Energy, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868941.json",
       "ok": true,
-      "detail": "HTTP 200, 3,593 KB in 132 ms"
+      "detail": "HTTP 200, 1,166 KB in 130 ms"
     },
     {
-      "name": "GRIFFON CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050725.json",
+      "name": "Vestis Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001967649.json",
       "ok": true,
-      "detail": "HTTP 200, 4,367 KB in 286 ms"
+      "detail": "HTTP 200, 766 KB in 31 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000050725.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000063296.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001868941.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001967649.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "efts.sec.gov_search-index_from200.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_50725_000162828026074359_0001628280-26-074359-index.htm",
-    "www.sec.gov_Archives_edgar_data_50725_000162828026074359_gffearningsreleaseq42026ex.htm",
-    "www.sec.gov_Archives_edgar_data_50725_000162828026074359_index.json",
-    "www.sec.gov_Archives_edgar_data_63296_000006329626000118_ex991_4q2026earningspr.htm",
-    "www.sec.gov_Archives_edgar_data_63296_000006329626000118_index.json"
+    "www.sec.gov_Archives_edgar_data_1868941_000186894126000056_0001868941-26-000056-index.htm",
+    "www.sec.gov_Archives_edgar_data_1868941_000186894126000056_flncq4andfullfy26earningsp.htm",
+    "www.sec.gov_Archives_edgar_data_1868941_000186894126000056_index.json",
+    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_0001628280-26-076329-index.htm",
+    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_index.json",
+    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_vstsq4fy26earningsrelease-.htm"
   ]
 }
