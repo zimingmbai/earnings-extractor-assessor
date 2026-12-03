@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T04:58:21+08:00",
+  "fetched_at": "2026-12-04T05:08:57+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,116 +16,116 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 45 ms"
+      "detail": "HTTP 200, 59 KB in 569 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03&from=100",
       "ok": true,
-      "detail": "HTTP 200, 54 KB in 20 ms"
+      "detail": "HTTP 200, 60 KB in 200 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 69 ms"
+      "detail": "HTTP 200, 148 KB in 104 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 52 ms"
+      "detail": "HTTP 200, 1 KB in 328 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 59 ms"
+      "detail": "HTTP 200, 361 KB in 209 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 45 ms"
+      "detail": "HTTP 200, 156 KB in 57 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 29 ms"
+      "detail": "HTTP 200, 1 KB in 200 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 84 ms"
+      "detail": "HTTP 200, 657 KB in 246 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 44 ms"
+      "detail": "HTTP 200, 153 KB in 85 ms"
     },
     {
-      "name": "SurgePays, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/index.json",
+      "name": "MOVADO GROUP INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 42 ms"
+      "detail": "HTTP 200, 1 KB in 181 ms"
     },
     {
-      "name": "SurgePays, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/ex99-1.htm",
+      "name": "MOVADO GROUP INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/eh260858771_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 79 KB in 100 ms"
+      "detail": "HTTP 200, 226 KB in 171 ms"
     },
     {
-      "name": "SHOE STATION GROUP INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526473085/index.json",
+      "name": "iQSTEL Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527702/000166357726000353/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 36 ms"
+      "detail": "HTTP 200, 1 KB in 111 ms"
     },
     {
-      "name": "SHOE STATION GROUP INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526473085/shoe-ex99_1.htm",
+      "name": "iQSTEL Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527702/000166357726000353/ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 599 KB in 88 ms"
+      "detail": "HTTP 200, 11 KB in 144 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 98 ms"
+      "detail": "HTTP 200, 3,175 KB in 83 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 90 ms"
+      "detail": "HTTP 200, 4,447 KB in 85 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 196 ms"
+      "detail": "HTTP 200, 2,745 KB in 114 ms"
     },
     {
-      "name": "SurgePays, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001392694.json",
+      "name": "MOVADO GROUP INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072573.json",
       "ok": true,
-      "detail": "HTTP 200, 2,293 KB in 591 ms"
+      "detail": "HTTP 200, 3,622 KB in 516 ms"
     },
     {
-      "name": "SHOE STATION GROUP INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895447.json",
+      "name": "iQSTEL Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001527702.json",
       "ok": true,
-      "detail": "HTTP 200, 2,421 KB in 768 ms"
+      "detail": "HTTP 200, 1,894 KB in 285 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000895447.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000072573.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001392694.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001527702.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -134,11 +134,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1392694_000149315226053931_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1392694_000149315226053931_index.json",
+    "www.sec.gov_Archives_edgar_data_1527702_000166357726000353_ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_1527702_000166357726000353_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_895447_000119312526473085_index.json",
-    "www.sec.gov_Archives_edgar_data_895447_000119312526473085_shoe-ex99_1.htm"
+    "www.sec.gov_Archives_edgar_data_72573_000095014226003145_eh260858771_ex9901.htm",
+    "www.sec.gov_Archives_edgar_data_72573_000095014226003145_index.json"
   ]
 }
