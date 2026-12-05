@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T10:52:18+08:00",
+  "fetched_at": "2026-12-05T11:01:20+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 48 ms"
+      "detail": "HTTP 200, 59 KB in 689 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04&from=100",
       "ok": true,
-      "detail": "HTTP 200, 48 KB in 17 ms"
+      "detail": "HTTP 200, 48 KB in 683 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 27 ms"
+      "detail": "HTTP 200, 148 KB in 121 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 32 ms"
+      "detail": "HTTP 200, 1 KB in 219 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 72 ms"
+      "detail": "HTTP 200, 361 KB in 408 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 14 ms"
+      "detail": "HTTP 200, 156 KB in 60 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 23 ms"
+      "detail": "HTTP 200, 1 KB in 130 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 49 ms"
+      "detail": "HTTP 200, 657 KB in 264 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 16 ms"
+      "detail": "HTTP 200, 153 KB in 130 ms"
     },
     {
       "name": "BUCKLE INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000041/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 21 ms"
+      "detail": "HTTP 200, 1 KB in 239 ms"
     },
     {
       "name": "BUCKLE INC filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000041/0000885245-26-000041-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 60 ms"
+      "detail": "HTTP 200, 10 KB in 112 ms"
     },
     {
       "name": "BUCKLE INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000041/bke20261120-8kexhibit.htm",
       "ok": true,
-      "detail": "HTTP 200, 114 KB in 99 ms"
+      "detail": "HTTP 200, 114 KB in 149 ms"
     },
     {
       "name": "GlobalTech Corp filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226007221/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 29 ms"
+      "detail": "HTTP 200, 1 KB in 172 ms"
     },
     {
       "name": "GlobalTech Corp press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226007221/global_ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 93 KB in 23 ms"
+      "detail": "HTTP 200, 93 KB in 190 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 42 ms"
+      "detail": "HTTP 200, 3,175 KB in 219 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 52 ms"
+      "detail": "HTTP 200, 4,447 KB in 141 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 42 ms"
+      "detail": "HTTP 200, 2,745 KB in 200 ms"
     },
     {
       "name": "BUCKLE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json",
       "ok": true,
-      "detail": "HTTP 200, 2,249 KB in 722 ms"
+      "detail": "HTTP 200, 2,249 KB in 243 ms"
     },
     {
       "name": "GlobalTech Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001938338.json",
       "ok": true,
-      "detail": "HTTP 200, 1,430 KB in 427 ms"
+      "detail": "HTTP 200, 1,430 KB in 350 ms"
     }
   ],
   "files": [
