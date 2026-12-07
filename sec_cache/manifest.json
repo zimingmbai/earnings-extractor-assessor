@@ -1,131 +1,138 @@
 {
-  "fetched_at": "2026-12-06T10:41:30+08:00",
+  "fetched_at": "2026-12-07T10:28:18+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-21",
-    "end": "2026-12-05",
+    "start": "2026-11-22",
+    "end": "2026-12-06",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 17,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-21&enddt=2026-12-05",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 165 ms"
+      "detail": "HTTP 200, 59 KB in 239 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-21&enddt=2026-12-05&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06&from=100",
       "ok": true,
-      "detail": "HTTP 200, 43 KB in 48 ms"
+      "detail": "HTTP 200, 43 KB in 114 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 28 ms"
+      "detail": "HTTP 200, 148 KB in 149 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 53 ms"
+      "detail": "HTTP 200, 1 KB in 221 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 37 ms"
+      "detail": "HTTP 200, 361 KB in 102 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 22 ms"
+      "detail": "HTTP 200, 156 KB in 92 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 39 ms"
+      "detail": "HTTP 200, 1 KB in 125 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 318 ms"
+      "detail": "HTTP 200, 657 KB in 164 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 23 ms"
+      "detail": "HTTP 200, 153 KB in 105 ms"
     },
     {
-      "name": "MiniMed Group, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026075612/index.json",
+      "name": "Torrid Holdings Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792781/000179278126000045/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 147 ms"
+      "detail": "HTTP 200, 1 KB in 89 ms"
     },
     {
-      "name": "MiniMed Group, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2062583/000162828026075612/exhibit991-fy27q2earningsr.htm",
+      "name": "Torrid Holdings Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792781/000179278126000045/0001792781-26-000045-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 244 KB in 46 ms"
+      "detail": "HTTP 200, 10 KB in 198 ms"
     },
     {
-      "name": "SABINE ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/index.json",
+      "name": "Torrid Holdings Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792781/000179278126000045/q32026earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 85 ms"
+      "detail": "HTTP 200, 204 KB in 111 ms"
     },
     {
-      "name": "SABINE ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
+      "name": "HOVNANIAN ENTERPRISES INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002308/index.json",
       "ok": true,
-      "detail": "HTTP 200, 33 KB in 77 ms"
+      "detail": "HTTP 200, 1 KB in 121 ms"
+    },
+    {
+      "name": "HOVNANIAN ENTERPRISES INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/357294/000175392626002308/ex991_1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 958 KB in 377 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 38 ms"
+      "detail": "HTTP 200, 3,175 KB in 183 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 39 ms"
+      "detail": "HTTP 200, 4,447 KB in 142 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 42 ms"
+      "detail": "HTTP 200, 2,745 KB in 127 ms"
     },
     {
-      "name": "MiniMed Group, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002062583.json",
+      "name": "Torrid Holdings Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792781.json",
       "ok": true,
-      "detail": "HTTP 200, 335 KB in 170 ms"
+      "detail": "HTTP 200, 1,108 KB in 1081 ms"
     },
     {
-      "name": "SABINE ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000710752.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "name": "HOVNANIAN ENTERPRISES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000357294.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,571 KB in 124 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000357294.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002062583.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001792781.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -135,9 +142,10 @@
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_2062583_000162828026075612_exhibit991-fy27q2earningsr.htm",
-    "www.sec.gov_Archives_edgar_data_2062583_000162828026075612_index.json",
-    "www.sec.gov_Archives_edgar_data_710752_000119312526487939_index.json",
-    "www.sec.gov_Archives_edgar_data_710752_000119312526487939_sbr-ex99_1.htm"
+    "www.sec.gov_Archives_edgar_data_1792781_000179278126000045_0001792781-26-000045-index.htm",
+    "www.sec.gov_Archives_edgar_data_1792781_000179278126000045_index.json",
+    "www.sec.gov_Archives_edgar_data_1792781_000179278126000045_q32026earningsrelease.htm",
+    "www.sec.gov_Archives_edgar_data_357294_000175392626002308_ex991_1.htm",
+    "www.sec.gov_Archives_edgar_data_357294_000175392626002308_index.json"
   ]
 }
