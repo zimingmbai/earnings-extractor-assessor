@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T15:04:58+08:00",
+  "fetched_at": "2026-12-08T15:16:07+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,55 +16,55 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-24&enddt=2026-12-08",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 387 ms"
+      "detail": "HTTP 200, 59 KB in 79 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-24&enddt=2026-12-08&from=100",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 773 ms"
+      "detail": "HTTP 200, 29 KB in 58 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 66 ms"
+      "detail": "HTTP 200, 148 KB in 67 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 161 ms"
+      "detail": "HTTP 200, 1 KB in 90 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 87 ms"
+      "detail": "HTTP 200, 361 KB in 62 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 41 ms"
+      "detail": "HTTP 200, 156 KB in 36 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 75 ms"
+      "detail": "HTTP 200, 1 KB in 937 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 56 ms"
+      "detail": "HTTP 200, 657 KB in 89 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 67 ms"
+      "detail": "HTTP 200, 153 KB in 39 ms"
     },
     {
       "name": "J M SMUCKER Co filing index",
@@ -76,49 +76,49 @@
       "name": "J M SMUCKER Co press release",
       "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000110/sjm20261124exhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 412 KB in 60 ms"
+      "detail": "HTTP 200, 412 KB in 65 ms"
     },
     {
       "name": "SurgePays, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 46 ms"
+      "detail": "HTTP 200, 1 KB in 70 ms"
     },
     {
       "name": "SurgePays, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 79 KB in 43 ms"
+      "detail": "HTTP 200, 79 KB in 118 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 102 ms"
+      "detail": "HTTP 200, 3,175 KB in 65 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 91 ms"
+      "detail": "HTTP 200, 4,447 KB in 65 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 88 ms"
+      "detail": "HTTP 200, 2,745 KB in 62 ms"
     },
     {
       "name": "J M SMUCKER Co company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091419.json",
       "ok": true,
-      "detail": "HTTP 200, 3,498 KB in 66 ms"
+      "detail": "HTTP 200, 3,498 KB in 94 ms"
     },
     {
       "name": "SurgePays, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001392694.json",
       "ok": true,
-      "detail": "HTTP 200, 2,293 KB in 310 ms"
+      "detail": "HTTP 200, 2,293 KB in 289 ms"
     }
   ],
   "files": [
