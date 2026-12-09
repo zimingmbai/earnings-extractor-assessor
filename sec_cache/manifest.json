@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T13:38:12+08:00",
+  "fetched_at": "2026-12-09T14:04:25+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 417 ms"
+      "detail": "HTTP 200, 59 KB in 517 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09&from=100",
       "ok": true,
-      "detail": "HTTP 200, 28 KB in 217 ms"
+      "detail": "HTTP 200, 28 KB in 321 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 100 ms"
+      "detail": "HTTP 200, 148 KB in 87 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 194 ms"
+      "detail": "HTTP 200, 1 KB in 102 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 86 ms"
+      "detail": "HTTP 200, 361 KB in 72 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 119 ms"
+      "detail": "HTTP 200, 156 KB in 53 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 78 ms"
+      "detail": "HTTP 200, 1 KB in 64 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 214 ms"
+      "detail": "HTTP 200, 657 KB in 133 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 75 ms"
+      "detail": "HTTP 200, 153 KB in 16 ms"
     },
     {
       "name": "OOMA INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 111 ms"
+      "detail": "HTTP 200, 1 KB in 131 ms"
     },
     {
       "name": "OOMA INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 881 KB in 121 ms"
+      "detail": "HTTP 200, 881 KB in 98 ms"
     },
     {
       "name": "NetApp, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 84 ms"
+      "detail": "HTTP 200, 1 KB in 117 ms"
     },
     {
       "name": "NetApp, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,745 KB in 134 ms"
+      "detail": "HTTP 200, 1,745 KB in 266 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 131 ms"
+      "detail": "HTTP 200, 3,175 KB in 26 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 131 ms"
+      "detail": "HTTP 200, 4,447 KB in 21 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 132 ms"
+      "detail": "HTTP 200, 2,745 KB in 16 ms"
     },
     {
       "name": "OOMA INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327688.json",
       "ok": true,
-      "detail": "HTTP 200, 1,967 KB in 415 ms"
+      "detail": "HTTP 200, 1,967 KB in 70 ms"
     },
     {
       "name": "NetApp, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002047.json",
       "ok": true,
-      "detail": "HTTP 200, 4,262 KB in 150 ms"
+      "detail": "HTTP 200, 4,262 KB in 70 ms"
     }
   ],
   "files": [
