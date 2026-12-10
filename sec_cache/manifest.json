@@ -1,144 +1,151 @@
 {
-  "fetched_at": "2026-12-09T14:04:25+08:00",
+  "fetched_at": "2026-12-10T17:29:00+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-25",
-    "end": "2026-12-09",
+    "start": "2026-11-26",
+    "end": "2026-12-10",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 18,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 517 ms"
+      "detail": "HTTP 200, 59 KB in 62 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
       "ok": true,
-      "detail": "HTTP 200, 28 KB in 321 ms"
+      "detail": "HTTP 200, 35 KB in 19 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 87 ms"
+      "detail": "HTTP 200, 148 KB in 109 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 102 ms"
+      "detail": "HTTP 200, 1 KB in 86 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 72 ms"
+      "detail": "HTTP 200, 361 KB in 183 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 53 ms"
+      "detail": "HTTP 200, 156 KB in 16 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 59 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 133 ms"
+      "detail": "HTTP 200, 657 KB in 164 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 16 ms"
+      "detail": "HTTP 200, 153 KB in 54 ms"
     },
     {
-      "name": "OOMA INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/index.json",
+      "name": "Macy's, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 131 ms"
+      "detail": "HTTP 200, 1 KB in 404 ms"
     },
     {
-      "name": "OOMA INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm",
+      "name": "Macy's, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 881 KB in 98 ms"
+      "detail": "HTTP 200, 10 KB in 68 ms"
     },
     {
-      "name": "NetApp, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/index.json",
+      "name": "Macy's, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 117 ms"
+      "detail": "HTTP 200, 314 KB in 67 ms"
     },
     {
-      "name": "NetApp, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+      "name": "ADOBE INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1,745 KB in 266 ms"
+      "detail": "HTTP 200, 1 KB in 62 ms"
+    },
+    {
+      "name": "ADOBE INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "ok": true,
+      "detail": "HTTP 200, 325 KB in 65 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 26 ms"
+      "detail": "HTTP 200, 3,175 KB in 24 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 21 ms"
+      "detail": "HTTP 200, 4,447 KB in 19 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 16 ms"
+      "detail": "HTTP 200, 2,745 KB in 19 ms"
     },
     {
-      "name": "OOMA INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327688.json",
+      "name": "Macy's, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794367.json",
       "ok": true,
-      "detail": "HTTP 200, 1,967 KB in 70 ms"
+      "detail": "HTTP 200, 3,750 KB in 211 ms"
     },
     {
-      "name": "NetApp, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002047.json",
+      "name": "ADOBE INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,262 KB in 70 ms"
+      "detail": "HTTP 200, 4,233 KB in 57 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001002047.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000794367.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000796343.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001327688.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1002047_000119312526483686_index.json",
-    "www.sec.gov_Archives_edgar_data_1002047_000119312526483686_ntap-ex99_1.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1327688_000132768826000023_index.json",
-    "www.sec.gov_Archives_edgar_data_1327688_000132768826000023_ooma-ex99_1.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_794367_000162828026076604_0001628280-26-076604-index.htm",
+    "www.sec.gov_Archives_edgar_data_794367_000162828026076604_index.json",
+    "www.sec.gov_Archives_edgar_data_794367_000162828026076604_m-20261202xexx991.htm",
+    "www.sec.gov_Archives_edgar_data_796343_000079634326000177_adbeex991q426.htm",
+    "www.sec.gov_Archives_edgar_data_796343_000079634326000177_index.json"
   ]
 }
