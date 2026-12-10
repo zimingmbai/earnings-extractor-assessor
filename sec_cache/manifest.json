@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T17:29:00+08:00",
+  "fetched_at": "2026-12-10T17:56:18+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,73 +16,73 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 62 ms"
+      "detail": "HTTP 200, 59 KB in 121 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 19 ms"
+      "detail": "HTTP 200, 35 KB in 100 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 109 ms"
+      "detail": "HTTP 200, 148 KB in 90 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 86 ms"
+      "detail": "HTTP 200, 1 KB in 135 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 183 ms"
+      "detail": "HTTP 200, 361 KB in 2128 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 16 ms"
+      "detail": "HTTP 200, 156 KB in 41 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 59 ms"
+      "detail": "HTTP 200, 1 KB in 50 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 164 ms"
+      "detail": "HTTP 200, 657 KB in 2117 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 54 ms"
+      "detail": "HTTP 200, 153 KB in 52 ms"
     },
     {
       "name": "Macy's, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 404 ms"
+      "detail": "HTTP 200, 1 KB in 52 ms"
     },
     {
       "name": "Macy's, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 68 ms"
+      "detail": "HTTP 200, 10 KB in 413 ms"
     },
     {
       "name": "Macy's, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 314 KB in 67 ms"
+      "detail": "HTTP 200, 314 KB in 1417 ms"
     },
     {
       "name": "ADOBE INC. filing index",
@@ -94,37 +94,37 @@
       "name": "ADOBE INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
       "ok": true,
-      "detail": "HTTP 200, 325 KB in 65 ms"
+      "detail": "HTTP 200, 325 KB in 616 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 24 ms"
+      "detail": "HTTP 200, 3,175 KB in 90 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 19 ms"
+      "detail": "HTTP 200, 4,447 KB in 100 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 19 ms"
+      "detail": "HTTP 200, 2,745 KB in 85 ms"
     },
     {
       "name": "Macy's, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794367.json",
       "ok": true,
-      "detail": "HTTP 200, 3,750 KB in 211 ms"
+      "detail": "HTTP 200, 3,750 KB in 273 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 57 ms"
+      "detail": "HTTP 200, 4,233 KB in 149 ms"
     }
   ],
   "files": [
