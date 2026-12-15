@@ -1,130 +1,136 @@
 {
-  "fetched_at": "2026-12-14T17:40:01+08:00",
+  "fetched_at": "2026-12-15T23:22:53+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-30",
-    "end": "2026-12-14",
+    "start": "2026-12-01",
+    "end": "2026-12-15",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 18,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-15",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 546 ms"
+      "detail": "HTTP 200, 59 KB in 283 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-15&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 676 ms"
+      "detail": "HTTP 200, 57 KB in 196 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 92 ms"
+      "detail": "HTTP 200, 148 KB in 46 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 164 ms"
+      "detail": "HTTP 200, 1 KB in 120 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 139 ms"
+      "detail": "HTTP 200, 361 KB in 199 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 29 ms"
+      "detail": "HTTP 200, 156 KB in 21 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 65 ms"
+      "detail": "HTTP 200, 2 KB in 107 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 156 ms"
+      "detail": "HTTP 200, 657 KB in 144 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 33 ms"
+      "detail": "HTTP 200, 153 KB in 24 ms"
     },
     {
-      "name": "Designer Brands Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000054/index.json",
+      "name": "CASEYS GENERAL STORES INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 70 ms"
+      "detail": "HTTP 200, 1 KB in 115 ms"
     },
     {
-      "name": "Designer Brands Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000054/q320268-kex991pressrelease.htm",
+      "name": "CASEYS GENERAL STORES INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 422 KB in 119 ms"
+      "detail": "HTTP 200, 10 KB in 96 ms"
     },
     {
-      "name": "METHODE ELECTRONICS INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/index.json",
+      "name": "CASEYS GENERAL STORES INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/q2fy2027earningspressrelea.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 103 ms"
+      "detail": "HTTP 200, 334 KB in 110 ms"
     },
     {
-      "name": "METHODE ELECTRONICS INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/mei-ex99_1.htm",
+      "name": "AMREP CORP. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/index.json",
       "ok": true,
-      "detail": "HTTP 200, 919 KB in 122 ms"
+      "detail": "HTTP 200, 1 KB in 118 ms"
+    },
+    {
+      "name": "AMREP CORP. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 15 KB in 161 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 78 ms"
+      "detail": "HTTP 200, 3,175 KB in 31 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 73 ms"
+      "detail": "HTTP 200, 4,447 KB in 32 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 65 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
-      "name": "Designer Brands Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001319947.json",
+      "name": "CASEYS GENERAL STORES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726958.json",
       "ok": true,
-      "detail": "HTTP 200, 3,726 KB in 87 ms"
+      "detail": "HTTP 200, 2,460 KB in 74 ms"
     },
     {
-      "name": "METHODE ELECTRONICS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065270.json",
+      "name": "AMREP CORP. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006207.json",
       "ok": true,
-      "detail": "HTTP 200, 2,771 KB in 75 ms"
+      "detail": "HTTP 200, 2,021 KB in 70 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000065270.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000006207.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000726958.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001319947.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
@@ -134,11 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1319947_000131994726000054_index.json",
-    "www.sec.gov_Archives_edgar_data_1319947_000131994726000054_q320268-kex991pressrelease.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_65270_000006527026000070_index.json",
-    "www.sec.gov_Archives_edgar_data_65270_000006527026000070_mei-ex99_1.htm"
+    "www.sec.gov_Archives_edgar_data_6207_000110465926136577_index.json",
+    "www.sec.gov_Archives_edgar_data_6207_000110465926136577_tm2631664d1_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_726958_000072695826000093_0000726958-26-000093-index.htm",
+    "www.sec.gov_Archives_edgar_data_726958_000072695826000093_index.json",
+    "www.sec.gov_Archives_edgar_data_726958_000072695826000093_q2fy2027earningspressrelea.htm"
   ]
 }
