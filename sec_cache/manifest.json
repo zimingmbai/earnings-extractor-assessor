@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:29:04+08:00",
+  "fetched_at": "2026-12-16T17:36:27+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 318 ms"
+      "detail": "HTTP 200, 59 KB in 841 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 395 ms"
+      "detail": "HTTP 200, 49 KB in 269 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 88 ms"
+      "detail": "HTTP 200, 148 KB in 185 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 184 ms"
+      "detail": "HTTP 200, 1 KB in 203 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 108 ms"
+      "detail": "HTTP 200, 361 KB in 71 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 54 ms"
+      "detail": "HTTP 200, 156 KB in 76 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 68 ms"
+      "detail": "HTTP 200, 2 KB in 59 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 58 ms"
+      "detail": "HTTP 200, 657 KB in 126 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 71 ms"
+      "detail": "HTTP 200, 153 KB in 33 ms"
     },
     {
       "name": "PVH CORP. /DE/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 36 ms"
+      "detail": "HTTP 200, 2 KB in 131 ms"
     },
     {
       "name": "PVH CORP. /DE/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/ex99120263q8k.htm",
       "ok": true,
-      "detail": "HTTP 200, 693 KB in 189 ms"
+      "detail": "HTTP 200, 693 KB in 95 ms"
     },
     {
       "name": "Planet Labs PBC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 91 ms"
     },
     {
       "name": "Planet Labs PBC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,130 KB in 97 ms"
+      "detail": "HTTP 200, 1,130 KB in 164 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 197 ms"
+      "detail": "HTTP 200, 3,175 KB in 46 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 200 ms"
+      "detail": "HTTP 200, 4,447 KB in 84 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 73 ms"
+      "detail": "HTTP 200, 2,745 KB in 64 ms"
     },
     {
       "name": "PVH CORP. /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078239.json",
       "ok": true,
-      "detail": "HTTP 200, 3,856 KB in 210 ms"
+      "detail": "HTTP 200, 3,856 KB in 411 ms"
     },
     {
       "name": "Planet Labs PBC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001836833.json",
       "ok": true,
-      "detail": "HTTP 200, 1,303 KB in 285 ms"
+      "detail": "HTTP 200, 1,303 KB in 264 ms"
     }
   ],
   "files": [
