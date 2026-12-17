@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:45:51+08:00",
+  "fetched_at": "2026-12-17T09:54:13+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 116 ms"
+      "detail": "HTTP 200, 59 KB in 258 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 57 KB in 43 ms"
+      "detail": "HTTP 200, 57 KB in 186 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 78 ms"
+      "detail": "HTTP 200, 149 KB in 214 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 60 ms"
+      "detail": "HTTP 200, 1 KB in 98 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 120 ms"
+      "detail": "HTTP 200, 361 KB in 69 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 42 ms"
+      "detail": "HTTP 200, 156 KB in 163 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 62 ms"
+      "detail": "HTTP 200, 2 KB in 51 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 121 ms"
+      "detail": "HTTP 200, 657 KB in 200 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 54 ms"
+      "detail": "HTTP 200, 153 KB in 161 ms"
     },
     {
       "name": "Rafael Holdings, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 61 ms"
+      "detail": "HTTP 200, 1 KB in 191 ms"
     },
     {
       "name": "Rafael Holdings, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea031536101ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 52 KB in 52 ms"
+      "detail": "HTTP 200, 52 KB in 79 ms"
     },
     {
       "name": "Vera Bradley, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 40 ms"
+      "detail": "HTTP 200, 2 KB in 75 ms"
     },
     {
       "name": "Vera Bradley, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/ex-99120261031.htm",
       "ok": true,
-      "detail": "HTTP 200, 292 KB in 73 ms"
+      "detail": "HTTP 200, 292 KB in 99 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 60 ms"
+      "detail": "HTTP 200, 3,175 KB in 304 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 64 ms"
+      "detail": "HTTP 200, 4,447 KB in 316 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 57 ms"
+      "detail": "HTTP 200, 2,745 KB in 539 ms"
     },
     {
       "name": "Rafael Holdings, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713863.json",
       "ok": true,
-      "detail": "HTTP 200, 1,945 KB in 63 ms"
+      "detail": "HTTP 200, 1,945 KB in 771 ms"
     },
     {
       "name": "Vera Bradley, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001495320.json",
       "ok": true,
-      "detail": "HTTP 200, 2,649 KB in 885 ms"
+      "detail": "HTTP 200, 2,649 KB in 532 ms"
     }
   ],
   "files": [
