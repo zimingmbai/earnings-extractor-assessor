@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T09:23:17+08:00",
+  "fetched_at": "2026-12-24T09:47:59+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 219 ms"
+      "detail": "HTTP 200, 59 KB in 878 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 162 ms"
+      "detail": "HTTP 200, 35 KB in 143 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 249 ms"
+      "detail": "HTTP 200, 148 KB in 152 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 297 ms"
+      "detail": "HTTP 200, 1 KB in 123 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 157 ms"
+      "detail": "HTTP 200, 361 KB in 195 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 238 ms"
+      "detail": "HTTP 200, 156 KB in 99 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 109 ms"
+      "detail": "HTTP 200, 2 KB in 91 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 126 ms"
+      "detail": "HTTP 200, 657 KB in 155 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 243 ms"
+      "detail": "HTTP 200, 153 KB in 91 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 269 ms"
+      "detail": "HTTP 200, 2 KB in 181 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/0001437749-26-039193-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 1692 ms"
+      "detail": "HTTP 200, 10 KB in 102 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm",
       "ok": true,
-      "detail": "HTTP 200, 139 KB in 597 ms"
+      "detail": "HTTP 200, 139 KB in 146 ms"
     },
     {
       "name": "DAKTRONICS INC /SD/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 70 ms"
+      "detail": "HTTP 200, 2 KB in 287 ms"
     },
     {
       "name": "DAKTRONICS INC /SD/ filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/0001628280-26-078138-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 484 ms"
+      "detail": "HTTP 200, 11 KB in 192 ms"
     },
     {
       "name": "DAKTRONICS INC /SD/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 412 KB in 521 ms"
+      "detail": "HTTP 200, 412 KB in 160 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 375 ms"
+      "detail": "HTTP 200, 3,175 KB in 153 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 401 ms"
+      "detail": "HTTP 200, 4,447 KB in 167 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 371 ms"
+      "detail": "HTTP 200, 2,745 KB in 160 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. company facts",
@@ -130,7 +130,7 @@
       "name": "DAKTRONICS INC /SD/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000915779.json",
       "ok": true,
-      "detail": "HTTP 200, 3,317 KB in 511 ms"
+      "detail": "HTTP 200, 3,317 KB in 287 ms"
     }
   ],
   "files": [
