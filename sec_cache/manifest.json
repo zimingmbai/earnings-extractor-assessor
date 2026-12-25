@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T09:15:42+08:00",
+  "fetched_at": "2026-12-25T09:42:48+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 112 ms"
+      "detail": "HTTP 200, 60 KB in 988 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24&from=100",
       "ok": true,
-      "detail": "HTTP 200, 22 KB in 104 ms"
+      "detail": "HTTP 200, 22 KB in 908 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 66 ms"
+      "detail": "HTTP 200, 148 KB in 58 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 88 ms"
+      "detail": "HTTP 200, 1 KB in 98 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 129 ms"
+      "detail": "HTTP 200, 361 KB in 79 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 48 ms"
+      "detail": "HTTP 200, 156 KB in 33 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 63 ms"
+      "detail": "HTTP 200, 2 KB in 67 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 103 ms"
+      "detail": "HTTP 200, 657 KB in 175 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 63 ms"
+      "detail": "HTTP 200, 153 KB in 42 ms"
     },
     {
       "name": "ABM INDUSTRIES INC /DE/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 60 ms"
     },
     {
       "name": "ABM INDUSTRIES INC /DE/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 591 KB in 154 ms"
+      "detail": "HTTP 200, 591 KB in 89 ms"
     },
     {
       "name": "DARDEN RESTAURANTS INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 438 ms"
+      "detail": "HTTP 200, 1 KB in 76 ms"
     },
     {
       "name": "DARDEN RESTAURANTS INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
       "ok": true,
-      "detail": "HTTP 200, 240 KB in 118 ms"
+      "detail": "HTTP 200, 240 KB in 68 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 73 ms"
+      "detail": "HTTP 200, 3,175 KB in 104 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 144 ms"
+      "detail": "HTTP 200, 4,447 KB in 101 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 103 ms"
+      "detail": "HTTP 200, 2,745 KB in 222 ms"
     },
     {
       "name": "ABM INDUSTRIES INC /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771497.json",
       "ok": true,
-      "detail": "HTTP 200, 3,485 KB in 267 ms"
+      "detail": "HTTP 200, 3,485 KB in 45 ms"
     },
     {
       "name": "DARDEN RESTAURANTS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000940944.json",
       "ok": true,
-      "detail": "HTTP 200, 4,111 KB in 142 ms"
+      "detail": "HTTP 200, 4,111 KB in 67 ms"
     }
   ],
   "files": [
